@@ -1,14 +1,14 @@
 {
   "started_ist": "2026-07-09 13:50 IST",
-  "balance": 430.19280613251783,
-  "in_position": true,
-  "entry_price": 47306.89,
-  "entry_time_ist": "08 Dec 11:00 IST",
-  "btc": 0.009084567032970996,
-  "cost_basis": 430.19280613251783,
-  "last_crossover_ts": 1796706900000,
-  "num_trades": 352,
-  "wins": 63,
-  "last_trade_pct": -1.565715234663545,
-  "last_exit_ist": "08 Dec 06:00 IST"
+  "balance": 432.19444108939376,
+  "in_position": false,
+  "entry_price": null,
+  "entry_time_ist": null,
+  "btc": 0.0,
+  "cost_basis": 0.0,
+  "last_crossover_ts": 1796738400000,
+  "num_trades": 353,
+  "wins": 64,
+  "last_trade_pct": 0.4652878728658605,
+  "last_exit_ist": "08 Dec 19:45 IST"
 }
